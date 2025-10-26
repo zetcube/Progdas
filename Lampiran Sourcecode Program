@@ -1,0 +1,38 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+const double pi = 3.1416;
+
+double distance(int x1, int y1, int x2, int y2){
+    return sqrt((x2-x1)*(x2-x1) + (y2-y1)*(y2-y1));
+}
+
+double circum(double r) {
+    return 2*pi*r;
+}
+
+double area(double r) {
+    return pi*r*r;
+}
+
+int main() {
+    int x1, x2, y1, y2;
+    double r;
+    cout << "Input the center (x1, y1) and a point (x2, y2) of a circle in a plane:\n"
+         << "Input x1: ";
+    cin >> x1;
+    cout << "Input y1: ";
+    cin >> y1;
+    cout << "Input x2: ";
+    cin >> x2;
+    cout << "Input y2: ";
+    cin >> y2;
+    cout << "The distance of two points is: " << distance(x1, y1, x2, y2) << endl;
+    r = distance(x1, y1, x2, y2);
+    cout << "The radius of the circle is: " << r << endl;
+    cout << "The circumference of the circle is: " << circum(r) << endl;
+    cout << "The area of the circle is: " << area(r);
+
+    return 0;
+}
